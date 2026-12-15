@@ -1,3 +1,14 @@
+import { ComingSoon } from "@/components/coming-soon"
+
+// Temporary "Coming Soon" page. The full landing page is preserved below:
+// to restore it, delete this component usage and uncomment the original.
+export default function HomePage() {
+  return <ComingSoon />
+}
+
+/* ---------------------------------------------------------------------------
+   ORIGINAL LANDING PAGE (commented out until launch)
+
 import { Navbar } from "@/components/navbar"
 import { HeroSection } from "@/components/hero-section"
 import { FeaturesSection } from "@/components/features-section"
@@ -19,3 +30,4 @@ export default function HomePage() {
     </main>
   )
 }
+--------------------------------------------------------------------------- */

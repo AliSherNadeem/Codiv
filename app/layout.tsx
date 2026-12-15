@@ -12,9 +12,9 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: "Codiv - Transform Your Coding Experience",
+  title: "Codiv - Coming Soon",
   description:
-    "AI-powered code editor with advanced features. Create, modify, and build apps with single prompts. Import from GitHub, live preview, and more.",
+    "Codiv is an AI-powered code editor that builds apps from a single prompt. Get early access.",
   generator: "app.codiv.dev",
     icons: {
     icon: "/codiv-favicon.ico", // put your favicon in /public folder
